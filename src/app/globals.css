@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Impact Label";
+  src: url("/fonts/ImpactLabel.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Impact Label Reversed";
+  src: url("/fonts/ImpactLabelReversed.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #000000;
+  --font-editorial: "Editorial New", Georgia, serif;
+  --font-impact: "Impact Label", "Permanent Marker", cursive;
+  --font-impact-reversed: "Impact Label Reversed", "Courier New", monospace;
+}
+
+html, body {
+  background-color: #fff;
+  color: #000;
+  font-family: var(--font-impact-reversed);
+}
+
+::selection {
+  background: #000;
+  color: #fff;
+}
